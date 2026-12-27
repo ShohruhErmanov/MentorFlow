@@ -2,6 +2,18 @@
 @import "tailwindcss";
 @config "../tailwind.config.js";
 
+/* The config names spacing steps xs–3xl, and Tailwind would use them for max-w-* too
+   (max-w-xl = 32px). --max-width-* is looked up first, so set the usual widths here. */
+@theme {
+  --max-width-xs: 20rem;
+  --max-width-sm: 24rem;
+  --max-width-md: 28rem;
+  --max-width-lg: 32rem;
+  --max-width-xl: 36rem;
+  --max-width-2xl: 42rem;
+  --max-width-3xl: 48rem;
+}
+
 /* ── Theme CSS Custom Properties ──────────────────────────────────────────── */
 
 :root {

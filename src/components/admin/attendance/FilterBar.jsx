@@ -42,7 +42,7 @@ export default function FilterBar({
 }) {
   return (
     <div className="mb-6 flex flex-col gap-3 rounded-2xl border border-[#e1e2ed] bg-white p-4 shadow-sm dark:border-slate-700 dark:bg-slate-800 sm:flex-row sm:flex-wrap sm:items-center">
-      <div className="sm:max-w-xs sm:flex-1">
+      <div className="sm:min-w-60 sm:max-w-xs sm:flex-1">
         <SearchInput
           placeholder="O'quvchi, guruh yoki mentor bo'yicha qidirish..."
           value={searchQuery}
