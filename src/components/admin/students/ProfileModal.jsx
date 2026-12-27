@@ -3,6 +3,7 @@ import Button from '../../ui/Button';
 import AttendanceProgress from '../../students/AttendanceProgress';
 import StatusBadge from './StatusBadge';
 import PaymentBadge from './PaymentBadge';
+import UserAvatar from '../../ui/UserAvatar';
 
 function InfoField({ label, value }) {
   return (
@@ -24,11 +25,7 @@ export default function ProfileModal({ isOpen, onClose, student }) {
     <Modal isOpen={isOpen} onClose={onClose} title="O'quvchi profili" className="max-w-xl">
       <div className="space-y-6">
         <div className="flex items-center gap-4">
-          <img
-            src={student.avatarUrl}
-            alt={`${student.firstName} ${student.lastName}`}
-            className="h-16 w-16 rounded-full object-cover shadow-sm"
-          />
+          <UserAvatar src={student.avatarUrl} name={`${student.firstName} ${student.lastName}`} className="h-16 w-16 shadow-sm" />
           <div>
             <p className="text-lg font-bold text-[#191b23] dark:text-white">
               {student.firstName} {student.lastName}

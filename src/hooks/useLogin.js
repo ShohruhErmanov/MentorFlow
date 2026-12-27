@@ -4,11 +4,12 @@ import { useNavigate } from 'react-router-dom'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { loginSchema } from '../validation/loginSchema'
 import { useAuth } from '../contexts/AuthContext'
+import { mockUsers } from '../auth/mockUsers'
 import { getDefaultPathForRole } from '../routes/roleRoutes'
 
 /**
  * Custom hook encapsulating login form logic, state, and submission.
- * @returns {{ form, onSubmit, isLoading, isSuccess, showPassword, togglePassword }}
+ * @returns {{ form, onSubmit, onDemoLogin, isLoading, isSuccess, showPassword, togglePassword }}
  */
 export function useLogin() {
   const [isLoading, setIsLoading] = useState(false)
@@ -53,11 +54,19 @@ export function useLogin() {
     }
   }
 
+  /** Signs in as a sample user, so visitors can look around without credentials. */
+  const onDemoLogin = (role) => {
+    const demoUser = mockUsers.find((u) => u.role === role)
+    const user = login(demoUser.username, demoUser.password)
+    navigate(getDefaultPathForRole(user.role), { replace: true })
+  }
+
   const togglePassword = () => setShowPassword((prev) => !prev)
 
   return {
     form,
     onSubmit: form.handleSubmit(onSubmit),
+    onDemoLogin,
     isLoading,
     isSuccess,
     showPassword,

@@ -8,6 +8,11 @@ import SocialButton from './ui/SocialButton.jsx'
 import Checkbox     from './ui/Checkbox.jsx'
 import Footer       from './Footer.jsx'
 
+const DEMO_ROLES = [
+  { role: 'admin', label: 'Demo: admin' },
+  { role: 'mentor', label: 'Demo: mentor' },
+]
+
 /**
  * Premium login card — max-w-[520px], max-h-[640px].
  * Padding 36px, blue-gradient submit button, no-scroll by design.
@@ -15,6 +20,7 @@ import Footer       from './Footer.jsx'
 export default function LoginCard({
   form,
   onSubmit,
+  onDemoLogin,
   isLoading,
   isSuccess,
   showPassword,
@@ -52,7 +58,7 @@ export default function LoginCard({
       animate="visible"
       className="w-full max-w-[520px] bg-white rounded-[28px] shadow-auth-card border border-slate-200/80
                  px-9 py-6 dark:bg-slate-800 dark:border-slate-700
-                 max-h-[calc(100vh-40px)] overflow-y-auto"
+                 max-h-[calc(100dvh-100px)] overflow-y-auto lg:max-h-[calc(100vh-40px)]"
       style={{ scrollbarWidth: 'none' }}
       role="main"
       aria-label="Login form card"
@@ -101,6 +107,36 @@ export default function LoginCard({
         <p className="text-sm text-body dark:text-slate-400">
           Hisobingizga kiring va ishlarni davom ettiring.
         </p>
+      </motion.div>
+
+      {/* ── Demo access ── */}
+      <motion.div
+        className="mb-4 rounded-xl border border-blue-200 bg-blue-50 p-3 dark:border-blue-500/30 dark:bg-blue-500/10"
+        custom={1}
+        variants={fieldVariants}
+        initial="hidden"
+        animate="visible"
+      >
+        <p className="mb-2 text-xs text-[#434655] dark:text-slate-300">
+          Parolsiz ko'rish, namuna ma'lumotlar bilan <span lang="en">(sample data, no password)</span>
+        </p>
+        <div className="grid grid-cols-2 gap-2">
+          {DEMO_ROLES.map(({ role, label }) => (
+            <button
+              key={role}
+              type="button"
+              onClick={() => onDemoLogin(role)}
+              disabled={isLoading || isSuccess}
+              className="h-10 rounded-lg border border-blue-300 bg-white text-sm font-semibold text-blue-700
+                         hover:border-blue-600 hover:bg-blue-600 hover:text-white
+                         focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600/50
+                         disabled:cursor-not-allowed disabled:opacity-60
+                         dark:border-blue-500/40 dark:bg-slate-800 dark:text-blue-300 dark:hover:bg-blue-600 dark:hover:text-white"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </motion.div>
 
       {/* ── Form ── */}

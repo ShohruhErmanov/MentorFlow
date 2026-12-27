@@ -4,6 +4,7 @@ import Button from '../../ui/Button';
 import Dropdown from '../../ui/Dropdown';
 import ProgressBar from '../../ui/ProgressBar';
 import StatusBadge from './StatusBadge';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function GroupCard({ group, onView, onEdit, onSchedule, onStudents, onAttendance, onAssignments, onArchive, onDelete }) {
   return (
@@ -55,11 +56,7 @@ export default function GroupCard({ group, onView, onEdit, onSchedule, onStudent
       </div>
 
       <div className="flex items-center gap-3">
-        <img
-          src={group.mentor.avatarUrl}
-          alt={group.mentor.name}
-          className="h-10 w-10 rounded-full object-cover shadow-sm"
-        />
+        <UserAvatar src={group.mentor.avatarUrl} name={group.mentor.name} className="h-10 w-10 shadow-sm" />
         <div>
           <p className="text-sm font-bold text-[#191b23] dark:text-white">{group.mentor.name}</p>
           <p className="text-xs font-medium text-[#737686] dark:text-slate-400">Mentor</p>

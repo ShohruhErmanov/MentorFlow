@@ -63,7 +63,7 @@ function buildSubmissionsForAssignment(assignment, index) {
       id: `${assignment.id}-S${String(i + 1).padStart(3, '0')}`,
       assignmentId: assignment.id,
       studentName: `${firstName} ${lastName}`,
-      avatarUrl: `https://i.pravatar.cc/150?u=asub-${seed}-${i}`,
+      avatarUrl: null,
       group: assignment.group,
       status,
       score: isGraded ? Math.min(assignment.maxScore, Math.round(assignment.maxScore * (0.65 + ((seed + i * 7) % 35) / 100))) : null,

@@ -16,12 +16,12 @@ export const COURSE_OPTIONS = [
 export const GROUP_OPTIONS = ['Group #101', 'Group #102', 'Group #103', 'Group #104', 'Group #105', 'G-42 Premium'];
 
 export const MENTOR_OPTIONS = [
-  { name: 'Javohir Orinjov', avatarUrl: 'https://i.pravatar.cc/150?u=amentor-1' },
-  { name: 'Malika Kamronova', avatarUrl: 'https://i.pravatar.cc/150?u=amentor-2' },
-  { name: 'Azizbek Nazarov', avatarUrl: 'https://i.pravatar.cc/150?u=amentor-3' },
-  { name: 'Akbar Sultanov', avatarUrl: 'https://i.pravatar.cc/150?u=amentor-4' },
-  { name: 'Nodira Qodirova', avatarUrl: 'https://i.pravatar.cc/150?u=amentor-5' },
-  { name: 'Sardor Muxtorov', avatarUrl: 'https://i.pravatar.cc/150?u=amentor-6' },
+  { name: 'Javohir Orinjov', avatarUrl: null },
+  { name: 'Malika Kamronova', avatarUrl: null },
+  { name: 'Azizbek Nazarov', avatarUrl: null },
+  { name: 'Akbar Sultanov', avatarUrl: null },
+  { name: 'Nodira Qodirova', avatarUrl: null },
+  { name: 'Sardor Muxtorov', avatarUrl: null },
 ];
 
 export const STATUS_OPTIONS = [

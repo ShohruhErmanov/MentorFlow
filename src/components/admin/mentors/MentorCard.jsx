@@ -2,17 +2,14 @@ import { Star } from 'lucide-react';
 import Card from '../../ui/Card';
 import Button from '../../ui/Button';
 import WeeklyActivityChart from './WeeklyActivityChart';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function MentorCard({ mentor, onView, onEdit }) {
   return (
     <Card className="flex flex-col gap-4 p-5">
       <div className="flex items-start gap-3">
         <div className="relative shrink-0">
-          <img
-            src={mentor.avatarUrl}
-            alt={`${mentor.firstName} ${mentor.lastName}`}
-            className="h-12 w-12 rounded-full object-cover shadow-sm"
-          />
+          <UserAvatar src={mentor.avatarUrl} name={`${mentor.firstName} ${mentor.lastName}`} className="h-12 w-12 shadow-sm" />
           <span
             className={`absolute -bottom-0.5 -right-0.5 h-3.5 w-3.5 rounded-full border-2 border-white dark:border-slate-800 ${
               mentor.isOnline ? 'bg-emerald-500' : 'bg-amber-400'

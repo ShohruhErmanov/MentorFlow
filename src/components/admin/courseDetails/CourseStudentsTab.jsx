@@ -1,5 +1,6 @@
 import Card from '../../ui/Card';
 import ProgressBar from '../../ui/ProgressBar';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function CourseStudentsTab({ course }) {
   if (course.students.length === 0) {
@@ -18,7 +19,7 @@ export default function CourseStudentsTab({ course }) {
       <ul className="space-y-4">
         {course.students.map((student) => (
           <li key={student.id} className="flex items-center gap-4">
-            <img src={student.avatarUrl} alt={student.name} className="h-9 w-9 rounded-full object-cover" />
+            <UserAvatar src={student.avatarUrl} name={student.name} className="h-9 w-9" />
             <span className="w-40 shrink-0 truncate text-sm font-semibold text-[#191b23] dark:text-white">
               {student.name}
             </span>

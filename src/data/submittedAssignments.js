@@ -2,7 +2,7 @@ export const submittedAssignmentsData = [
   {
     id: 1,
     studentName: 'Azizbek Rahimov',
-    avatar: 'https://i.pravatar.cc/150?u=a042581f4e29026024d',
+    avatar: null,
     group: 'Frontend - F1 guruhi',
     assignmentTitle: 'React komponentlari va State boshqaruvi',
     description: 'Ushbu vazifada React komponentlaridan foydalanilgan.',
@@ -36,7 +36,7 @@ export const submittedAssignmentsData = [
   {
     id: 3,
     studentName: 'Sardor Aliyev',
-    avatar: 'https://i.pravatar.cc/150?u=a042581f4e29026704d',
+    avatar: null,
     group: 'Frontend - F1 guruhi',
     assignmentTitle: 'JavaScript asosi: DOM manipulyatsiyasi',
     description: 'DOM manipulyatsiyasi boyicha tayyorlangan.',
@@ -69,7 +69,7 @@ export const submittedAssignmentsData = [
   {
     id: 5,
     studentName: 'Nargiza Vohidova',
-    avatar: 'https://i.pravatar.cc/150?u=a04258114e29026702d',
+    avatar: null,
     group: 'Design - D1 guruhi',
     assignmentTitle: 'Figma yordamida UI/UX dizayn',
     description: 'Mobil ilova dizayni.',

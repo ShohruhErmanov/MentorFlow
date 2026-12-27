@@ -13,7 +13,7 @@ const mockStudents = Array.from({ length: 40 }).map((_, i) => {
   return {
     id: `ST-${1000 + i}`,
     name: `O'quvchi Ismi ${i + 1}`,
-    avatar: `https://i.pravatar.cc/150?u=${i}`,
+    avatar: null,
     phone: `+998 90 ${Math.floor(Math.random() * 900) + 100} ${Math.floor(Math.random() * 90) + 10} ${Math.floor(Math.random() * 90) + 10}`,
     attendance,
     score: avgScore,

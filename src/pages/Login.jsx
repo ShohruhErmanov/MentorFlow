@@ -129,12 +129,12 @@ function LeftPanel() {
 function RightPanel({ loginProps }) {
   return (
     <section
-      className="flex h-full bg-white dark:bg-slate-900 items-center justify-center
+      className="flex h-full flex-col gap-4 bg-white dark:bg-slate-900 items-center justify-center
                  px-4 sm:px-8 lg:px-10 overflow-hidden"
       aria-label="Tizimga kirish bo'limi"
     >
       {/* Mobile-only logo */}
-      <div className="lg:hidden absolute top-6 left-1/2 -translate-x-1/2">
+      <div className="shrink-0 lg:hidden">
         <Logo size="md" />
       </div>
 

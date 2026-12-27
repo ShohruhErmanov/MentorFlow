@@ -2,6 +2,7 @@ import Modal from '../ui/Modal';
 import Button from '../ui/Button';
 import StatusBadge from './StatusBadge';
 import AttendanceProgress from './AttendanceProgress';
+import UserAvatar from '../ui/UserAvatar';
 
 export default function StudentDetailsModal({ isOpen, onClose, student }) {
   if (!student) return null;
@@ -10,7 +11,7 @@ export default function StudentDetailsModal({ isOpen, onClose, student }) {
     <Modal isOpen={isOpen} onClose={onClose} title="O'quvchi ma'lumotlari">
       <div className="space-y-6">
         <div className="flex items-center gap-4">
-          <img src={student.avatar} alt={student.name} className="h-16 w-16 rounded-full object-cover shadow-sm" />
+          <UserAvatar src={student.avatar} name={student.name} className="h-16 w-16 shadow-sm" />
           <div>
             <h3 className="text-xl font-bold text-[#191b23]">{student.name}</h3>
             <p className="text-sm font-medium text-[#737686]">ID: {student.id}</p>

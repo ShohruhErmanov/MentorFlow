@@ -4,11 +4,11 @@
 export const CATEGORY_OPTIONS = ['Frontend', 'Dizayn', 'Backend', 'Mobile', 'Data Science', 'Marketing'];
 
 export const MENTOR_OPTIONS = [
-  { name: 'Ali Valiyev', position: 'Katta Mentor', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-1' },
-  { name: 'Malika Rustamova', position: 'Art Direktor', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-2' },
-  { name: 'Jasur Sobirov', position: 'Senior Engineer', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-3' },
-  { name: 'Nodira Qodirova', position: 'Mentor', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-4' },
-  { name: 'Bekzod Toirov', position: 'Lead Mentor', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-5' },
+  { name: 'Ali Valiyev', position: 'Katta Mentor', avatarUrl: null },
+  { name: 'Malika Rustamova', position: 'Art Direktor', avatarUrl: null },
+  { name: 'Jasur Sobirov', position: 'Senior Engineer', avatarUrl: null },
+  { name: 'Nodira Qodirova', position: 'Mentor', avatarUrl: null },
+  { name: 'Bekzod Toirov', position: 'Lead Mentor', avatarUrl: null },
 ];
 
 export const DURATION_OPTIONS = ['3 oy', '4 oy', '6 oy', '8 oy', '12 oy'];
@@ -71,7 +71,7 @@ function buildCourseStudents(studentCount, seed) {
   return Array.from({ length: sampleSize }).map((_, i) => ({
     id: String(seed * 100 + i + 1).padStart(3, '0'),
     name: `${STUDENT_FIRST_NAMES[(seed + i) % STUDENT_FIRST_NAMES.length]} ${STUDENT_LAST_NAMES[(seed + i * 3) % STUDENT_LAST_NAMES.length]}`,
-    avatarUrl: `https://i.pravatar.cc/150?u=cstudent-${seed}-${i}`,
+    avatarUrl: null,
     progress: 30 + ((seed + i * 6) % 65),
   }));
 }
@@ -86,7 +86,7 @@ const featuredCourses = [
       "Ushbu kurs davomida siz HTML, CSS va JavaScript asoslaridan boshlab, React yordamida zamonaviy, responsiv web ilovalar yaratishni o'rganasiz. Kurs amaliy loyihalar orqali olib boriladi.",
     duration: '6 oy',
     price: 1800000,
-    mentor: { name: 'Ali Valiyev', position: 'Katta Mentor', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-1' },
+    mentor: { name: 'Ali Valiyev', position: 'Katta Mentor', avatarUrl: null },
     coverImageUrl: 'https://picsum.photos/seed/mf-course-frontend/640/360',
     studentCount: 124,
     progressPercent: 85,
@@ -106,7 +106,7 @@ const featuredCourses = [
       "Kurs davomida Figma dasturida professional darajada ishlashni, foydalanuvchi tadqiqotlarini o'tkazishni va zamonaviy, chiroyli interfeyslar yaratishni o'rganasiz.",
     duration: '4 oy',
     price: 1400000,
-    mentor: { name: 'Malika Rustamova', position: 'Art Direktor', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-2' },
+    mentor: { name: 'Malika Rustamova', position: 'Art Direktor', avatarUrl: null },
     coverImageUrl: 'https://picsum.photos/seed/mf-course-uiux/640/360',
     studentCount: 86,
     progressPercent: 62,
@@ -126,7 +126,7 @@ const featuredCourses = [
       "Ushbu kursda Python tilida Django va FastAPI freymvorklari yordamida ishonchli, xavfsiz va kengaytiriladigan backend tizimlarni qanday qurishni o'rganasiz.",
     duration: '8 oy',
     price: 2200000,
-    mentor: { name: 'Jasur Sobirov', position: 'Senior Engineer', avatarUrl: 'https://i.pravatar.cc/150?u=cmentor-3' },
+    mentor: { name: 'Jasur Sobirov', position: 'Senior Engineer', avatarUrl: null },
     coverImageUrl: 'https://picsum.photos/seed/mf-course-python/640/360',
     studentCount: 0,
     progressPercent: 0,

@@ -5,6 +5,7 @@ import Button from '../../ui/Button';
 import AttendanceProgress from '../../students/AttendanceProgress';
 import StatusBadge from './StatusBadge';
 import PaymentBadge from './PaymentBadge';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function StudentRow({ student, index, onView, onEdit, onAttendance, onPayment, onToggleBlock, onDelete }) {
   const isBlocked = student.status === 'blocked';
@@ -19,11 +20,7 @@ export default function StudentRow({ student, index, onView, onEdit, onAttendanc
     >
       <td className="px-6 py-4">
         <div className="flex items-center gap-3">
-          <img
-            src={student.avatarUrl}
-            alt={`${student.firstName} ${student.lastName}`}
-            className="h-10 w-10 shrink-0 rounded-full object-cover shadow-sm"
-          />
+          <UserAvatar src={student.avatarUrl} name={`${student.firstName} ${student.lastName}`} className="h-10 w-10 shadow-sm" />
           <div>
             <p className="text-sm font-bold text-[#191b23] dark:text-white">
               {student.firstName} {student.lastName}

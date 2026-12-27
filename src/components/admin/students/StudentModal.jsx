@@ -67,7 +67,7 @@ export default function StudentModal({ mode, isOpen, onClose, onSubmit, student,
   const submit = handleSubmit((data) => {
     onSubmit({
       ...data,
-      avatarUrl: avatarUrl ?? `https://i.pravatar.cc/150?u=${data.username}`,
+      avatarUrl,
     });
   });
 

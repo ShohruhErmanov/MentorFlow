@@ -6,6 +6,7 @@ import Button from '../../ui/Button';
 import InputField from '../../ui/InputField';
 import Textarea from '../../ui/Textarea';
 import AttachmentCard from './AttachmentCard';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function ReviewPanel({ submissions, maxScore, selectedId, onSelect, onGrade, onReturn }) {
   const reviewable = submissions.filter((s) => s.status !== 'pending');
@@ -56,7 +57,7 @@ export default function ReviewPanel({ submissions, maxScore, selectedId, onSelec
                     : 'hover:bg-[#f3f3fe] dark:hover:bg-slate-700/40',
                 )}
               >
-                <img src={submission.avatarUrl} alt={submission.studentName} className="h-8 w-8 rounded-full object-cover" />
+                <UserAvatar src={submission.avatarUrl} name={submission.studentName} className="h-8 w-8" />
                 <div className="min-w-0 flex-1">
                   <p className="truncate text-sm font-semibold text-[#191b23] dark:text-white">{submission.studentName}</p>
                   <p className="text-xs font-medium text-[#737686] dark:text-slate-400">
@@ -71,7 +72,7 @@ export default function ReviewPanel({ submissions, maxScore, selectedId, onSelec
 
       <Card className="p-6">
         <div className="mb-5 flex items-center gap-3">
-          <img src={selected.avatarUrl} alt={selected.studentName} className="h-11 w-11 rounded-full object-cover" />
+          <UserAvatar src={selected.avatarUrl} name={selected.studentName} className="h-11 w-11" />
           <div>
             <p className="text-base font-bold text-[#191b23] dark:text-white">{selected.studentName}</p>
             <p className="text-xs font-medium text-[#737686] dark:text-slate-400">{selected.group}</p>

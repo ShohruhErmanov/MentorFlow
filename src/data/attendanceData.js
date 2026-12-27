@@ -90,7 +90,7 @@ export const attendanceStudents = [
   {
     id: 1,
     name: 'Azizbek Abdullayev',
-    avatar: 'https://i.pravatar.cc/150?u=azizbek',
+    avatar: null,
     initials: 'AA',
     date: '07.10.2025, 14:00',
     status: 'present',
@@ -99,7 +99,7 @@ export const attendanceStudents = [
   {
     id: 2,
     name: 'Malika Karimova',
-    avatar: 'https://i.pravatar.cc/150?u=malika',
+    avatar: null,
     initials: 'MK',
     date: '07.10.2025, 14:15',
     status: 'late',
@@ -117,7 +117,7 @@ export const attendanceStudents = [
   {
     id: 4,
     name: "Madina To'rayeva",
-    avatar: 'https://i.pravatar.cc/150?u=madina',
+    avatar: null,
     initials: 'MT',
     date: '07.10.2025, 13:55',
     status: 'present',
@@ -126,7 +126,7 @@ export const attendanceStudents = [
   {
     id: 5,
     name: 'Jamshid Karimov',
-    avatar: 'https://i.pravatar.cc/150?u=jamshid',
+    avatar: null,
     initials: 'JK',
     date: '07.10.2025, 14:02',
     status: 'present',
@@ -135,7 +135,7 @@ export const attendanceStudents = [
   {
     id: 6,
     name: 'Nilufar Ergasheva',
-    avatar: 'https://i.pravatar.cc/150?u=nilufar',
+    avatar: null,
     initials: 'NE',
     date: '-',
     status: 'vacation',
@@ -144,7 +144,7 @@ export const attendanceStudents = [
   {
     id: 7,
     name: 'Bobur Xasanov',
-    avatar: 'https://i.pravatar.cc/150?u=bobur',
+    avatar: null,
     initials: 'BX',
     date: '07.10.2025, 14:00',
     status: 'present',
@@ -153,7 +153,7 @@ export const attendanceStudents = [
   {
     id: 8,
     name: 'Dilnoza Toshmatova',
-    avatar: 'https://i.pravatar.cc/150?u=dilnoza',
+    avatar: null,
     initials: 'DT',
     date: '07.10.2025, 14:20',
     status: 'late',
@@ -171,7 +171,7 @@ export const attendanceStudents = [
   {
     id: 10,
     name: 'Kamola Nazarova',
-    avatar: 'https://i.pravatar.cc/150?u=kamola-n',
+    avatar: null,
     initials: 'KN',
     date: '07.10.2025, 14:05',
     status: 'present',

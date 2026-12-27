@@ -11,12 +11,12 @@ export const COURSE_OPTIONS = [
 ];
 
 export const MENTOR_OPTIONS = [
-  { name: 'Alisher Vahobov', avatarUrl: 'https://i.pravatar.cc/150?u=gmentor-0' },
-  { name: 'Jahongir Qosimov', avatarUrl: 'https://i.pravatar.cc/150?u=gmentor-1' },
-  { name: 'Malika Rahmatova', avatarUrl: 'https://i.pravatar.cc/150?u=gmentor-2' },
-  { name: 'Rustam Aliyev', avatarUrl: 'https://i.pravatar.cc/150?u=gmentor-3' },
-  { name: 'Sevara Ahmedova', avatarUrl: 'https://i.pravatar.cc/150?u=gmentor-4' },
-  { name: 'Bekzod Toirov', avatarUrl: 'https://i.pravatar.cc/150?u=gmentor-5' },
+  { name: 'Alisher Vahobov', avatarUrl: null },
+  { name: 'Jahongir Qosimov', avatarUrl: null },
+  { name: 'Malika Rahmatova', avatarUrl: null },
+  { name: 'Rustam Aliyev', avatarUrl: null },
+  { name: 'Sevara Ahmedova', avatarUrl: null },
+  { name: 'Bekzod Toirov', avatarUrl: null },
 ];
 
 export const STUDENT_STATUS_OPTIONS = [
@@ -75,7 +75,7 @@ function buildStudents(count, seed) {
     return {
       id: String(seed * 100 + i + 1).padStart(3, '0'),
       name: `${firstName} ${lastName}`,
-      avatarUrl: `https://i.pravatar.cc/150?u=gstudent-${seed}-${i}`,
+      avatarUrl: null,
       phone: `+998 9${i % 10} ${100 + seed} ${10 + (i % 80)} ${20 + (i % 70)}`,
       attendance: 70 + ((seed + i * 5) % 30),
       score: 60 + ((seed + i * 7) % 40),

@@ -4,6 +4,7 @@ import Dropdown from '../ui/Dropdown';
 import Button from '../ui/Button';
 import StatusBadge from './StatusBadge';
 import AttendanceProgress from './AttendanceProgress';
+import UserAvatar from '../ui/UserAvatar';
 
 export default function StudentRow({ student, index, onView, onEdit, onDelete }) {
   const renderTrendIcon = (score) => {
@@ -22,11 +23,7 @@ export default function StudentRow({ student, index, onView, onEdit, onDelete })
     >
       <td className="px-6 py-4">
         <div className="flex items-center gap-3">
-          <img
-            src={student.avatar}
-            alt={student.name}
-            className="h-10 w-10 shrink-0 rounded-full object-cover shadow-sm"
-          />
+          <UserAvatar src={student.avatar} name={student.name} className="h-10 w-10 shadow-sm" />
           <div>
             <p className="text-sm font-bold text-[#191b23] dark:text-white">{student.name}</p>
             <p className="text-xs font-medium text-[#737686] dark:text-slate-400">{student.id} • {student.group}</p>

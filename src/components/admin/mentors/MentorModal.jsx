@@ -67,7 +67,7 @@ export default function MentorModal({ mode, isOpen, onClose, onSubmit, mentor, e
     onSubmit({
       ...data,
       groups,
-      avatarUrl: avatarUrl ?? `https://i.pravatar.cc/150?u=${data.username}`,
+      avatarUrl,
     });
   });
 

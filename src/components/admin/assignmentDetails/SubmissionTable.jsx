@@ -6,6 +6,7 @@ import Button from '../../ui/Button';
 import SearchInput from '../../ui/SearchInput';
 import Pagination from '../../ui/Pagination';
 import EmptyState from '../../ui/EmptyState';
+import UserAvatar from '../../ui/UserAvatar';
 
 const ITEMS_PER_PAGE = 8;
 
@@ -72,7 +73,7 @@ export default function SubmissionTable({ submissions, maxScore, onView, onRevie
                     <tr key={submission.id}>
                       <td className="py-3 pr-4">
                         <div className="flex items-center gap-2.5">
-                          <img src={submission.avatarUrl} alt={submission.studentName} className="h-8 w-8 rounded-full object-cover" />
+                          <UserAvatar src={submission.avatarUrl} name={submission.studentName} className="h-8 w-8" />
                           <span className="text-sm font-semibold text-[#191b23] dark:text-white">{submission.studentName}</span>
                         </div>
                       </td>

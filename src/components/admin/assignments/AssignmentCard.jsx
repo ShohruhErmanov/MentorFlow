@@ -7,6 +7,7 @@ import Dropdown from '../../ui/Dropdown';
 import ProgressBar from '../../ui/ProgressBar';
 import { getDeadlineStatus } from './deadlineStatus';
 import { getSubmissionCountsForAssignment } from '../../../constants/mockSubmissions';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function AssignmentCard({ assignment, onView, onEdit, onSubmissions, onResults, onExtendDeadline, onArchive, onDelete }) {
   const deadlineStatus = getDeadlineStatus(assignment);
@@ -69,7 +70,7 @@ export default function AssignmentCard({ assignment, onView, onEdit, onSubmissio
 
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2.5">
-          <img src={assignment.mentor.avatarUrl} alt={assignment.mentor.name} className="h-8 w-8 rounded-full object-cover" />
+          <UserAvatar src={assignment.mentor.avatarUrl} name={assignment.mentor.name} className="h-8 w-8" />
           <p className="truncate text-xs font-bold text-[#191b23] dark:text-white">{assignment.mentor.name}</p>
         </div>
         <div className="shrink-0 text-right">

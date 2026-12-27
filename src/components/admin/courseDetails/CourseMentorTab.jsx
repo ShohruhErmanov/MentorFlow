@@ -1,11 +1,12 @@
 import { Mail } from 'lucide-react';
 import Card from '../../ui/Card';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function CourseMentorTab({ course }) {
   return (
     <Card className="p-6">
       <div className="flex items-center gap-4">
-        <img src={course.mentor.avatarUrl} alt={course.mentor.name} className="h-16 w-16 rounded-full object-cover shadow-sm" />
+        <UserAvatar src={course.mentor.avatarUrl} name={course.mentor.name} className="h-16 w-16 shadow-sm" />
         <div>
           <p className="text-lg font-bold text-[#191b23] dark:text-white">{course.mentor.name}</p>
           <p className="text-sm font-semibold text-[#2563eb] dark:text-blue-400">{course.mentor.position}</p>

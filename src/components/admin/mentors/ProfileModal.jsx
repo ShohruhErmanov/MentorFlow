@@ -2,6 +2,7 @@ import { Star } from 'lucide-react';
 import Modal from '../../ui/Modal';
 import Button from '../../ui/Button';
 import WeeklyActivityChart from './WeeklyActivityChart';
+import UserAvatar from '../../ui/UserAvatar';
 
 function InfoField({ label, value }) {
   return (
@@ -24,11 +25,7 @@ export default function ProfileModal({ isOpen, onClose, mentor }) {
       <div className="space-y-6">
         <div className="flex items-center gap-4">
           <div className="relative shrink-0">
-            <img
-              src={mentor.avatarUrl}
-              alt={`${mentor.firstName} ${mentor.lastName}`}
-              className="h-16 w-16 rounded-full object-cover shadow-sm"
-            />
+            <UserAvatar src={mentor.avatarUrl} name={`${mentor.firstName} ${mentor.lastName}`} className="h-16 w-16 shadow-sm" />
             <span
               className={`absolute -bottom-0.5 -right-0.5 h-4 w-4 rounded-full border-2 border-white dark:border-slate-800 ${
                 mentor.isOnline ? 'bg-emerald-500' : 'bg-amber-400'

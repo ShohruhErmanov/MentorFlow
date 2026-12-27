@@ -78,7 +78,7 @@ export function useAdminGroupDetails() {
     const newStudent = {
       id: String(Date.now()).slice(-3),
       name: data.studentName,
-      avatarUrl: `https://i.pravatar.cc/150?u=newstudent-${Date.now()}`,
+      avatarUrl: null,
       phone: '—',
       attendance: 0,
       score: 0,

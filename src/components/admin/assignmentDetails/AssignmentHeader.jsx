@@ -4,6 +4,7 @@ import clsx from 'clsx';
 import Card from '../../ui/Card';
 import Button from '../../ui/Button';
 import { getDeadlineStatus } from '../assignments/deadlineStatus';
+import UserAvatar from '../../ui/UserAvatar';
 
 const STATUS_META = {
   active: { label: 'Faol', className: 'bg-[#dbe1ff] text-[#2563eb] dark:bg-blue-500/10 dark:text-blue-400' },
@@ -58,7 +59,7 @@ export default function AssignmentHeader({ assignment, onEdit }) {
             <MetaField label="Guruh">{assignment.group}</MetaField>
             <MetaField label="Mentor">
               <span className="flex items-center gap-1.5">
-                <img src={assignment.mentor.avatarUrl} alt={assignment.mentor.name} className="h-5 w-5 rounded-full object-cover" />
+                <UserAvatar src={assignment.mentor.avatarUrl} name={assignment.mentor.name} className="h-5 w-5" />
                 {assignment.mentor.name}
               </span>
             </MetaField>

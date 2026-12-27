@@ -2,16 +2,13 @@ import { Mail, Phone, MapPin, Calendar, MessageSquare, MoreHorizontal } from 'lu
 import Button from '../../ui/Button';
 import Dropdown from '../../ui/Dropdown';
 import StatusBadge from '../StatusBadge';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function StudentProfileCard({ student, onMessageClick }) {
   return (
     <div className="rounded-[24px] border border-[#e1e2ed] bg-white p-8 shadow-[0_2px_10px_rgba(0,0,0,0.02)] dark:border-slate-700 dark:bg-slate-800">
       <div className="flex flex-col items-center text-center">
-        <img
-          src={student.avatar}
-          alt={student.name}
-          className="mb-5 h-32 w-32 rounded-full object-cover"
-        />
+        <UserAvatar src={student.avatar} name={student.name} className="mb-5 h-32 w-32" />
         <h2 className="text-2xl font-bold text-[#191b23] dark:text-white">{student.name}</h2>
         <p className="mt-1.5 text-[13px] font-medium text-[#737686] dark:text-slate-400">
           {student.course} · {student.group}

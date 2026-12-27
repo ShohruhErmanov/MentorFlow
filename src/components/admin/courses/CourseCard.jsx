@@ -4,6 +4,7 @@ import Button from '../../ui/Button';
 import Dropdown from '../../ui/Dropdown';
 import ProgressBar from '../../ui/ProgressBar';
 import StatusBadge from './StatusBadge';
+import UserAvatar from '../../ui/UserAvatar';
 
 export default function CourseCard({ course, onView, onEdit, onStudents, onMentor, onGroups, onStatistics, onArchive, onDelete }) {
   return (
@@ -72,7 +73,7 @@ export default function CourseCard({ course, onView, onEdit, onStudents, onMento
         </div>
 
         <div className="flex items-center gap-2.5">
-          <img src={course.mentor.avatarUrl} alt={course.mentor.name} className="h-8 w-8 rounded-full object-cover" />
+          <UserAvatar src={course.mentor.avatarUrl} name={course.mentor.name} className="h-8 w-8" />
           <div className="min-w-0">
             <p className="truncate text-xs font-bold text-[#191b23] dark:text-white">{course.mentor.name}</p>
             <p className="truncate text-[11px] font-medium text-[#737686] dark:text-slate-400">{course.mentor.position}</p>
